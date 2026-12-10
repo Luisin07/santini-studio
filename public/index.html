@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Santini Studio · Sites para empresas e para a cultura</title>
+<meta name="description" content="Santini Studio desenvolve sites sob medida para empresas de qualquer área: institucional, loja virtual e pedidos direto no WhatsApp. Especialidade da casa: rap e cultura.">
+<meta name="theme-color" content="#14332C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Santini Studio · Sites para empresas e para a cultura">
+<meta property="og:description" content="Sites sob medida, do comércio à cena. Institucional, loja virtual e pedidos direto no WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2314332C'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23C9A46C'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* ---------- Paleta: verde de azulejo de boteco + latão + papel ---------- */
+  :root{
+    --garrafa:#14332C;
+    --garrafa-fundo:#0F2722;
+    --latao:#C9A46C;
+    --papel:#ECE5D6;
+    --papel-suave:#B9B3A3;
+    --linha:rgba(236,229,214,.18);
+    --gut:20px; --max:1120px;
+    --serif:'Fraunces',Georgia,'Times New Roman',serif;
+    --sans:'Hanken Grotesk',system-ui,-apple-system,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{background:var(--garrafa);color:var(--papel);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit}
+  [hidden]{display:none!important}
+  :focus-visible{outline:2px solid var(--latao);outline-offset:3px}
+  .wrap{max-width:var(--max);margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+  section{padding:96px 0}
+  @media(max-width:700px){section{padding:72px 0}}
+  h2{font-family:var(--serif);font-weight:400;font-variation-settings:'opsz' 96,'SOFT' 50;font-size:clamp(36px,6vw,64px);line-height:1.02;letter-spacing:-.015em;margin-bottom:40px;max-width:16ch}
+
+  /* ---------- Topo ---------- */
+  .top{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
+  .marca{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .selo{width:44px;height:44px;border-radius:50%;border:1px solid var(--latao);display:grid;place-items:center;font-family:var(--serif);font-size:26px;line-height:1;color:var(--latao);padding-top:2px;flex:none}
+  .marca span{font-family:var(--serif);font-size:19px;letter-spacing:.01em}
+  .top nav{display:flex;gap:24px;font-size:15px}
+  .top nav a{text-decoration:none;color:var(--papel-suave);padding:10px 0}
+  .top nav a:hover{color:var(--papel)}
+  @media(max-width:700px){.top nav a.opt{display:none}}
+
+  /* ---------- Hero ---------- */
+  .hero{padding-top:56px;padding-bottom:104px;border-bottom:1px solid var(--linha)}
+  .hero h1{font-family:var(--serif);font-weight:350;font-variation-settings:'opsz' 144,'SOFT' 100,'WONK' 1;font-size:clamp(46px,9.4vw,132px);line-height:.96;letter-spacing:-.025em;max-width:13ch}
+  .hero h1 em{font-style:italic;font-weight:300;color:var(--latao)}
+  .hero .lede{margin-top:40px;max-width:50ch;font-size:clamp(18px,2.2vw,21px);color:var(--papel-suave)}
+  .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font:600 16px var(--sans);text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+  .btn.cheio{background:var(--latao);color:var(--garrafa)}
+  .btn.cheio:hover{background:var(--papel)}
+  .btn.vazio{border:1px solid var(--papel-suave)}
+  .btn.vazio:hover{border-color:var(--papel)}
+  .provas{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:48px;font-size:15px;color:var(--papel-suave)}
+  .provas b{color:var(--papel);font-weight:600}
+
+  /* ---------- O que eu faço: duas frentes em ficha de encarte ---------- */
+  .frente + .frente{margin-top:72px}
+  .frente-tit{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 16px;margin-bottom:8px}
+  .frente-tit h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.4vw,36px);line-height:1.1}
+  .etiqueta{display:inline-block;border:1px solid var(--latao);color:var(--latao);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+  .frente-sub{color:var(--papel-suave);max-width:56ch;margin-bottom:24px}
+  .creditos{list-style:none;border-top:1px solid var(--linha)}
+  .creditos li{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:22px 0;border-bottom:1px solid var(--linha)}
+  @media(min-width:820px){.creditos li{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:baseline;gap:40px}}
+  .creditos h4{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.6vw,28px);line-height:1.15;display:flex;align-items:baseline;gap:14px}
+  .creditos h4::after{content:"";flex:1;border-bottom:1px dotted var(--papel-suave);transform:translateY(-6px);opacity:.6}
+  @media(max-width:819px){.creditos h4::after{display:none}}
+  .creditos p{color:var(--papel-suave);max-width:52ch}
+
+  /* ---------- Como funciona ---------- */
+  .processo{background:var(--garrafa-fundo)}
+  .passos{list-style:none;display:grid;gap:36px;counter-reset:p}
+  @media(min-width:820px){.passos{grid-template-columns:repeat(4,1fr);gap:28px}}
+  .passos li{counter-increment:p;border-top:1px solid var(--latao);padding-top:18px}
+  .passos li::before{content:counter(p);display:block;font-family:var(--serif);font-style:italic;font-size:44px;line-height:1;color:var(--latao);margin-bottom:14px}
+  .passos h3{font-family:var(--serif);font-weight:500;font-size:22px;margin-bottom:8px}
+  .passos p{color:var(--papel-suave);font-size:16px}
+
+  /* ---------- Trabalho: cases ---------- */
+  .cases{display:grid;gap:24px}
+  .case{border-radius:4px;padding:clamp(28px,5vw,56px);display:grid;gap:28px}
+  @media(min-width:900px){.case{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:end}}
+  .case.papel{background:var(--papel);color:var(--garrafa)}
+  .case.linha{border:1px solid var(--linha)}
+  .case h3{font-family:var(--serif);font-weight:400;font-variation-settings:'opsz' 144,'SOFT' 100;font-size:clamp(38px,6.2vw,76px);line-height:.95;letter-spacing:-.02em}
+  .case .quando{margin-top:12px;font-size:15px;opacity:.75}
+  .case .numero{margin-top:28px;font-family:var(--serif);font-size:clamp(30px,4vw,44px);line-height:1}
+  .case .numero small{display:block;font-family:var(--sans);font-size:14px;margin-top:6px;opacity:.75}
+  .case p{font-size:17px;max-width:48ch}
+  .case ul{list-style:none;margin:18px 0 26px;display:grid;gap:8px}
+  .case li{padding-left:18px;position:relative;font-size:16px}
+  .case li::before{content:"";position:absolute;left:0;top:.75em;width:8px;height:1px;background:currentColor}
+  .case.papel .btn.cheio{background:var(--garrafa);color:var(--papel)}
+  .case.papel .btn.cheio:hover{background:#1f4a40}
+  .em-obra{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border:1px dashed var(--linha);border-radius:4px;padding:28px clamp(28px,5vw,56px)}
+  .em-obra strong{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3vw,32px)}
+  .em-obra span{color:var(--papel-suave)}
+
+  /* ---------- Quem faz ---------- */
+  .quem{display:grid;gap:32px}
+  @media(min-width:820px){.quem{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}}
+  .quem p{color:var(--papel-suave);max-width:52ch;margin-bottom:16px}
+  .quem > div:first-child p{color:var(--papel);font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);line-height:1.35}
+
+  /* ---------- Contato ---------- */
+  .contato{background:var(--garrafa-fundo)}
+  .contato h2{max-width:14ch}
+  .contato p{color:var(--papel-suave);max-width:46ch;margin:-16px 0 32px}
+
+  footer{padding:32px 0 48px;border-top:1px solid var(--linha);color:var(--papel-suave);font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  @media(max-width:520px){.acoes .btn{flex:1 1 100%}}
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="marca" href="#topo" aria-label="Santini Studio, início"><span class="selo" aria-hidden="true">S</span><span>Santini Studio</span></a>
+  <nav aria-label="Seções">
+    <a class="opt" href="#faco">O que eu faço</a>
+    <a class="opt" href="#trabalho">Trabalho</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="topo">
+  <!-- ================= HERO ================= -->
+  <div class="wrap hero">
+    <h1>Sites sob medida, do comércio <em>à cena.</em></h1>
+    <p class="lede">Desenvolvo sites para empresas de qualquer área e para projetos da cultura: site institucional, loja virtual e páginas que mandam o pedido direto pro seu WhatsApp. Visual moderno, rápido no celular e feito pra trazer cliente.</p>
+    <div class="acoes">
+      <a class="btn cheio js-wpp" href="https://wa.me/5511949862012" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn vazio" href="#trabalho">Ver o trabalho</a>
+    </div>
+    <p class="provas"><span><b>Atlas Music Group</b> no ar em 11 dias</span><span><b>Bloco 7 FM</b> virou o site oficial</span><span>Especialidade da casa: <b>rap e cultura</b></span></p>
+  </div>
+
+  <!-- ================= O QUE EU FAÇO ================= -->
+  <section id="faco">
+    <div class="wrap">
+      <h2>O que eu faço</h2>
+
+      <div class="frente">
+        <div class="frente-tit"><h3>Para empresas</h3></div>
+        <p class="frente-sub">Comércio, clínicas, escritórios, restaurantes, prestadores de serviço e marcas.</p>
+        <ul class="creditos">
+          <li><h4>Site da empresa</h4><p>Quem você é, o que oferece e como falar com você, num endereço próprio (.com.br) que passa confiança.</p></li>
+          <li><h4>Loja virtual</h4><p>Vitrine, carrinho, frete e pagamento funcionando, com a cara da sua marca e não de um modelo pronto.</p></li>
+          <li><h4>Pedido no WhatsApp</h4><p>O cliente escolhe, monta o pedido ou orçamento no site e ele já chega pronto na sua conversa.</p></li>
+          <li><h4>Painel pra equipe</h4><p>Atualize produtos, agenda e conteúdo pelo celular, sem depender de programador pra cada ajuste.</p></li>
+        </ul>
+      </div>
+
+      <div class="frente">
+        <div class="frente-tit"><h3>Para a cultura</h3><span class="etiqueta">Especialidade da casa</span></div>
+        <p class="frente-sub">Artistas, rádios, selos, eventos e marcas da cena. Cresci no rap e falo a língua de quem faz.</p>
+        <ul class="creditos">
+          <li><h4>Lançamentos e divulgação</h4><p>Disco, single, show ou evento: uma página que leva o público pro play, pro ingresso e pra data, e muda sozinha quando o dia chega.</p></li>
+          <li><h4>Merch e drop</h4><p>Vitrine de drop e venda online com a cara do projeto, do primeiro boné à coleção inteira.</p></li>
+          <li><h4>A casa digital do projeto</h4><p>Agenda, vídeos, parceiros e links num endereço só, no lugar do link solto na bio.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COMO FUNCIONA ================= -->
+  <section class="processo" id="como">
+    <div class="wrap">
+      <h2>Como funciona</h2>
+      <ol class="passos">
+        <li><h3>Escuta</h3><p>Entendo o negócio, o público e o que precisa vender antes de abrir o editor.</p></li>
+        <li><h3>Protótipo pronto</h3><p>Você vê o site funcionando antes de decidir qualquer coisa.</p></li>
+        <li><h3>No ar</h3><p>Domínio, segurança e testes no celular, onde o seu cliente está.</p></li>
+        <li><h3>Junto</h3><p>Manutenção e ajustes depois do lançamento, sem sumir.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= TRABALHO ================= -->
+  <section id="trabalho">
+    <div class="wrap">
+      <h2>Trabalho</h2>
+      <div class="cases">
+
+        <article class="case papel">
+          <div>
+            <h3>Atlas Music Group</h3>
+            <p class="quando">Site da empresa, novembro de 2026</p>
+            <p class="numero">11 dias<small>do briefing ao domínio no ar</small></p>
+          </div>
+          <div>
+            <p>Empresa de negócios na música, com catálogos, conexões internacionais e A&amp;R. O material estava espalhado num rascunho que não abria direito no celular. Virou um site próprio, com domínio e contato que já chega qualificado.</p>
+            <ul>
+              <li>Globo 3D interativo que mostra o alcance internacional</li>
+              <li>Artistas com foto e número de ouvintes, e players do Spotify</li>
+              <li>"Monte seu projeto": o cliente escolhe o serviço e o pedido chega no WhatsApp ou no e-mail</li>
+            </ul>
+            <a class="btn cheio" href="https://atlasmusicgroup.com.br" target="_blank" rel="noopener">Ver o site no ar</a>
+          </div>
+        </article>
+
+        <article class="case linha">
+          <div>
+            <h3>Bloco 7 FM</h3>
+            <p class="quando">Site oficial, outubro de 2026</p>
+          </div>
+          <div>
+            <p>A rádio do Sain vivia num link na bio. Fiz o site antes de ser chamado, pro lançamento de <em>Última Mesa da Lapa</em>, e em duas semanas ele virou o oficial, em bloco7fm.com.br.</p>
+            <ul>
+              <li>Disco em todas as plataformas e a Estação ao vivo em destaque</li>
+              <li>RO7A: a rota dos parceiros, com endereço e vídeo de cada um</li>
+              <li>Mural de relatos de fãs, moderado por um painel no celular</li>
+            </ul>
+            <a class="btn vazio" href="https://bloco7fm.com.br" target="_blank" rel="noopener">Ver o site no ar</a>
+          </div>
+        </article>
+
+        <div class="em-obra" id="caseTZ" hidden>
+          <strong>TZ da Coronel</strong>
+          <span>Em produção: site oficial e loja da nova fase</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= QUEM FAZ ================= -->
+  <section id="quem">
+    <div class="wrap quem">
+      <div>
+        <p>Cresci com o rap como trilha do dia inteiro. Hoje junto isso com desenvolvimento.</p>
+      </div>
+      <div>
+        <p>Sou Luis Santini, de São Paulo. Estudo Ciência da Computação na FIAP e trabalhei com desenvolvimento de e-commerce de verdade: integrações, cálculo de frete e checkout de lojas no ar.</p>
+        <p>Trabalho de perto, com poucos projetos por vez, do primeiro papo até depois do lançamento. Atendo empresas e artistas de todo o Brasil.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTATO ================= -->
+  <section class="contato" id="contato">
+    <div class="wrap">
+      <h2>Tem um projeto ou uma ideia na rua?</h2>
+      <p>Me conta o que você precisa. Respondo no WhatsApp, normalmente no mesmo dia.</p>
+      <div class="acoes">
+        <a class="btn cheio js-wpp" href="https://wa.me/5511949862012" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn vazio" id="ctaIg" href="https://instagram.com/santinistudio.sp" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn vazio" id="ctaEmail" href="#" hidden>Mandar e-mail</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="ano">2026</span> Santini Studio · São Paulo</span>
+    <a href="https://instagram.com/santinistudio.sp" target="_blank" rel="noopener">@santinistudio.sp</a>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   CONFIGURAÇÃO
+   ========================================================= */
+var WHATSAPP = "5511949862012";
+var MENSAGEM_WPP = "Oi, Luis! Vi o site do Santini Studio e quero conversar sobre um projeto.";
+var EMAIL = "";
+var MOSTRAR_TZ = false;
+
+/* =========================================================
+   LINKS E DETALHES
+   ========================================================= */
+var wpp = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(MENSAGEM_WPP);
+document.querySelectorAll(".js-wpp").forEach(function(a){ a.href = wpp; });
+if(EMAIL){ var e = document.getElementById("ctaEmail"); e.href = "mailto:" + EMAIL; e.hidden = false; }
+if(MOSTRAR_TZ){ document.getElementById("caseTZ").hidden = false; }
+document.getElementById("ano").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
